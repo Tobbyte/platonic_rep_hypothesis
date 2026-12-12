@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+datasets
+matplotlib
+plotly
+nbformat
+ipykernel

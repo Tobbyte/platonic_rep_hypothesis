@@ -1,0 +1,57 @@
+{
+  "models": {
+    "sentence-transformers/all-MiniLM-L6-v2": {
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "max_seq_length": 256,
+      "query_prefix_applied_to_queries": "",
+      "normalize_embeddings": true,
+      "n_vectors": 13092,
+      "updated": "2026-12-10T13:51:15+00:00",
+      "versions": {
+        "torch": "2.2.2",
+        "sentence_transformers": "3.1.1",
+        "transformers": "4.44.2"
+      }
+    },
+    "BAAI/bge-small-en-v1.5": {
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "max_seq_length": 512,
+      "query_prefix_applied_to_queries": "",
+      "normalize_embeddings": true,
+      "n_vectors": 13092,
+      "updated": "2026-12-10T13:52:03+00:00",
+      "versions": {
+        "torch": "2.2.2",
+        "sentence_transformers": "3.1.1",
+        "transformers": "4.44.2"
+      }
+    },
+    "sentence-transformers/all-mpnet-base-v2": {
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "max_seq_length": 384,
+      "query_prefix_applied_to_queries": "",
+      "normalize_embeddings": true,
+      "n_vectors": 13091,
+      "updated": "2026-12-11T21:00:30+00:00",
+      "versions": {
+        "torch": "2.2.2",
+        "sentence-transformers": "3.1.1",
+        "transformers": "4.44.2"
+      }
+    },
+    "BAAI/bge-base-en-v1.5": {
+      "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+      "max_seq_length": 512,
+      "query_prefix_applied_to_queries": "",
+      "normalize_embeddings": true,
+      "n_vectors": 13091,
+      "updated": "2026-12-11T23:11:20+00:00",
+      "versions": {
+        "torch": "2.2.2",
+        "sentence-transformers": "3.1.1",
+        "transformers": "4.44.2"
+      }
+    }
+  },
+  "regime": "default"
+}
